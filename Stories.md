@@ -1,14 +1,26 @@
 # Producer Uploading a Beat
 
-* Producer opens the site on their desktop
+* Producer realized the album is wrong and clicks "Edit Beat"
+* Producer selects a different album
+
+# Producer
+
+## Producer -- Creating an Account
+
 * Producer clicks "Upload Beat" and the AuthenticationRequired page opens (and sets OnAuthenticatePage to "/upload")
 * Producer clicks "Sign Up"
 * Producer enters "Account Name", "Password", "Repeat Password" and submits
 * Producer sees message "Please confirm your email address at EMAIL"
 * Producer opens email, clicks account confirmation link
 * Producer is redirected to OnAuthenticatePage, in this case "upload" (the Upload page)
+
+## Producer -- Creation - Reading Upload Instructions
+
 * Producer clicks on "How to export Beat from FL Studio" and reads instructions
-* Producer clicks "Upload Beat Now"
+* Producer clicks "Upload Beat Now" to be redirected upload page
+
+## Producer -- Creation - Entering Basic Beat Information
+
 * Producer enters the name of the Beat
 * Producer selects "Create new Album"
 * Producer Enters name of album and selects an album cover to upload
@@ -17,7 +29,14 @@
 * Producer clicks play to playback on various beats until the correct one is found
 * Producer clicks "Select" on correct remixed beat and the search box closes
 * Producer selected the wrong remixed beat and therefore clicks "Clear" button on remixed beat
-* Producer clicks "Add Channels". Empty channels (with no sound) are grayed out and are marked as "Empty" these are not uploaded.
+
+## Producer -- Creation - Adding Channels
+
+* Producer clicks "Add Channels" and is met with an upload dialog. Empty channels (with no sound) are grayed out and are marked as "Empty" these are not uploaded.
+* Producer removes channel that would've been uploaded by clicking 'X'
+
+## Producer -- Creation - Adding Groups
+
 * Producer enters group name under the "New Group" section and clicks "Add Group"
 * Producer realizes group name was spelled wrong and enters another name in the group name input field.
 * Producer deletes group by clicking the "X" symbol
@@ -25,14 +44,32 @@
 * Producer assigns a channel to that group by, in the channel box, selecting the group name in a selection dropdown
 * Producer assigns another channel to that group by clicking the drag symbol and dragging the channel onto that group
 * Producer changes the color of that group by selecting a color from the color dropdown in the group. All channels in the group also get that color.
+
+## Producer -- Creation - Adding Channel Selections
+
 * Producer clicks "Toggle All" to deselect all channels
 *	Producer selects a few channels then under "Save Channel Selection" enters a name for the selection and finally clicks "Save"
+
+## Producer -- Creation - Playback
+
 * Producer selects a position of the song he wants to play back, then presses the play button.
 * Producer presses the pause button to pause playback
+
+## Producer -- Creation - Upload
+
 * Producer clicks "Upload Beat Now" and is redirected to the upload page which displays the conversion (to ogg) and upload progress of all channels.
 * Producer is redirected to the beat page once it's uploaded
-* Producer realized the album is wrong and clicks "Edit Beat"
-* Producer selects a different album
+
+## Producer -- Editing
+
+* Producer clicks "Manage My Beats"
+* Producer selects beat from list and clicks edit and edit page opens
+* Producer edits basic beat info, groups, channel selections (channels themselves cannot be added or removed after upload)
+
+## Producer -- Deletion
+
+* Producer clicks "Manage My Beats"
+* Producer selects beat from list and clicks delete
 
 # Logged Out Consumer
 
