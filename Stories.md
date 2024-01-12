@@ -34,25 +34,38 @@
 * Producer realized the album is wrong and clicks "Edit Beat"
 * Producer selects a different album
 
-# Logged Out Consumer Listening to Beats
 
-* Consumer opens the site on their phone
+
+# Logged Out Consumer -- Searching Beats on Home Page
+
 * Consumer opens app and the "Home" page opens. This page is a mix of a landing page, search page and trending page
 * Consumer enters a beat name in the search field and the search results appear
 * Consumer clicks play on search result and the result immediately plays back and displays a player at the bottom of the screen
-* Consumer clicks on the artist's name on the player at the bottom. The player persists and the "Artist" page is opened.
-* Consumer clicks on a beat in the artist's page, and it begins playing
-* Consumer clicks "By Release Date" and the artist's beats are now ordered by that and grouped by album instead of by playback count
-* Consumer enters a beat name in the search field and immediately the beat list is filtered according to that search
+ 
+# Logged Out Consumer -- Saving Custom Channel Selections show Account required Message
+
 * Consumer clicks on the "Split" button of a beat in the search results and the split page opens
 * Consumer clicks on the selection preset "Instrumental" and only the instrumental channels remain selected
 * Consumer deselects a channel and the "Save Channel Selection" input field and button appear.
 * Consumer enters a channel selection name and clicks the button. A popup appears "This feature requires an account .. Login / Sign Up ?"
-* Consumer doesn't want to log in and clicks "Cancel"
-* Consumer goes back to homepage, clicks split on another trending song
+
+# Logged Out Consumer -- Searching Beats on Arist's Page
+
+* Consumer clicks on the artist's name on a beat on the home trending page. The "Artist" page is opened.
+* Consumer clicks play on a beat in the artist's page, and it begins playing
+* Consumer clicks "By Release Date" and the artist's beats are now ordered by that and grouped by album instead of by playback count
+* Consumer enters a beat name in the search field and immediately the beat list is filtered according to that search
+
+# Logged Out Consumer -- Channel Selection Non-Persistence
+
+* Consumer goes to homepage, clicks split on a trending song
+* Consumer selects channels on that song
+* Consumer goes to homepage again, clicks split on another trending song
 * Consumer goes back to homepage, clicks split on the initially split song and the channel selection was discarded and is back to default
 * Consumer clicks on "Add to Playlist" on a beat. A popup appears "This feature requires an account .. Login / Sign Up ?"
 * Consumer doesn't want to log in and clicks "Cancel"
+
+
 
 # Logged In Consumer -- Adding a beat to a Playlist
 
