@@ -18,6 +18,7 @@ Welcome to the channeled_beats_v1 wiki!
   * Upload progress
   * Conversion to ogg format for optimal compression
   * Creation of saved channel selections: "Instrumental", "A capella" (no instruments just voices)
+  * Remixes
 * Playback
   * Ability to create playlists
   * Ability to create saved channel selections
