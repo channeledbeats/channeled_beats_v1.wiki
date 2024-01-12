@@ -23,3 +23,4 @@ Welcome to the channeled_beats_v1 wiki!
   * Ability to create saved channel selections
   * Download progress
   * Visualization
+  * History
