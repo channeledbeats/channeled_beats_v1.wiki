@@ -34,29 +34,29 @@
 * Producer realized the album is wrong and clicks "Edit Beat"
 * Producer selects a different album
 
+# Logged Out Consumer
 
-
-# Logged Out Consumer -- Searching Beats on Home Page
+## Logged Out Consumer -- Searching Beats on Home Page
 
 * Consumer opens app and the "Home" page opens. This page is a mix of a landing page, search page and trending page
 * Consumer enters a beat name in the search field and the search results appear
 * Consumer clicks play on search result and the result immediately plays back and displays a player at the bottom of the screen
  
-# Logged Out Consumer -- Saving Custom Channel Selections show Account required Message
+## Logged Out Consumer -- Saving Custom Channel Selections show Account required Message
 
 * Consumer clicks on the "Split" button of a beat in the search results and the split page opens
 * Consumer clicks on the selection preset "Instrumental" and only the instrumental channels remain selected
 * Consumer deselects a channel and the "Save Channel Selection" input field and button appear.
 * Consumer enters a channel selection name and clicks the button. A popup appears "This feature requires an account .. Login / Sign Up ?"
 
-# Logged Out Consumer -- Searching Beats on Arist's Page
+## Logged Out Consumer -- Searching Beats on Arist's Page
 
 * Consumer clicks on the artist's name on a beat on the home trending page. The "Artist" page is opened.
 * Consumer clicks play on a beat in the artist's page, and it begins playing
 * Consumer clicks "By Release Date" and the artist's beats are now ordered by that and grouped by album instead of by playback count
 * Consumer enters a beat name in the search field and immediately the beat list is filtered according to that search
 
-# Logged Out Consumer -- Channel Selection Non-Persistence
+## Logged Out Consumer -- Channel Selection Non-Persistence
 
 * Consumer goes to homepage, clicks split on a trending song
 * Consumer selects channels on that song
@@ -65,21 +65,21 @@
 * Consumer clicks on "Add to Playlist" on a beat. A popup appears "This feature requires an account .. Login / Sign Up ?"
 * Consumer doesn't want to log in and clicks "Cancel"
 
+# Logged In Consumer
 
-
-# Logged In Consumer -- Adding a beat to a Playlist
+## Logged In Consumer -- Adding a beat to a Playlist
 
 * Consumer clicks on "Add to Playlist" on a beat. The AddToPlaylist page opens up.
 * Consumer enters new playlist name under the "New Playlist" section and clicks "Add to Playlist" then the playlist opens up
 
-# Logged In Consumer -- Channel Selection Persistence
+## Logged In Consumer -- Channel Selection Persistence
 
 * Consumer clicks "Split" on a track on the home page trending list
 * Consumer selects some channels
 * Consumer goes back, clicks "Play" on another trending song
 * Consumer clicks "Split" again on the first selected song and the selected channels were saved from the previous time
 
-# Logged In Consumer -- Playing from the Playback History
+## Logged In Consumer -- Playing from the Playback History
 
 * Consumer clicks on "Playback History" and a list of previously played beats loads
 * Consumer clicks play on a beat that isn't the newest in the playback history (playing a beat from history doesn't affect history)
