@@ -81,7 +81,7 @@
 * Consumer deselects a channel and the "Save Channel Selection" input field and button appear.
 * Consumer enters a channel selection name and clicks the button. A popup appears "This feature requires an account .. Login / Sign Up ?"
 
-## Logged Out Consumer -- Searching Beats on Arist's Page
+## Logged Out Consumer -- Searching Beats on Artist's Page
 
 * Consumer clicks on the artist's name on a beat on the home trending page. The "Artist" page is opened.
 * Consumer clicks play on a beat in the artist's page, and it begins playing
