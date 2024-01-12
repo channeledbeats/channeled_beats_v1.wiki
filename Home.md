@@ -11,6 +11,7 @@ Welcome to the channeled_beats_v1 wiki!
 ## Things channeled_beats_v1 improves over channeled_beats_v0:
 
 * Adds acccounts
+* Desktop Version
 * Upload
   * Detection and removal of empty channels
   * Ability to combine channels
