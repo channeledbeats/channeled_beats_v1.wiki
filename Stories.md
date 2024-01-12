@@ -1,6 +1,6 @@
-# Producer uploading a Beat
+# Producer Uploading a Beat
 
-* Producer opens the app on their desktop
+* Producer opens the site on their desktop
 * Producer clicks "Upload Beat" and the AuthenticationRequired page opens (and sets OnAuthenticatePage to "/upload")
 * Producer clicks "Sign Up"
 * Producer enters "Account Name", "Password", "Repeat Password" and submits
@@ -10,6 +10,8 @@
 * Producer clicks on "How to export Beat from FL Studio" and reads instructions
 * Producer clicks "Upload Beat Now"
 * Producer enters the name of the Beat
+* Producer selects "Create new Album"
+* Producer Enters name of album and selects an album cover to upload
 * Producer clicks "Select Original Beat" under the "Is this Beat a remix?" and a large search box opens
 * Producer enters name of remixed beat or artist
 * Producer clicks play to playback on various beats until the correct one is found
@@ -29,8 +31,10 @@
 * Producer presses the pause button to pause playback
 * Producer clicks "Upload Beat Now" and is redirected to the upload page which displays the conversion (to ogg) and upload progress of all channels.
 * Producer is redirected to the beat page once it's uploaded
+* Producer realized the album is wrong and clicks "Edit Beat"
+* Producer selects a different album
 
-# Logged Out Consumer listening to Beats
+# Logged Out Consumer Listening to Beats
 
 * Consumer opens the site on their phone
 * Consumer opens app and the "Home" page opens. This page is a mix of a landing page, search page and trending page
@@ -38,7 +42,7 @@
 * Consumer clicks play on search result and the result immediately plays back and displays a player at the bottom of the screen
 * Consumer clicks on the artist's name on the player at the bottom. The player persists and the "Artist" page is opened.
 * Consumer clicks on a beat in the artist's page, and it begins playing
-* Consumer clicks "By Release Date" and the artist's beats are now ordered by that instead of by playback count
+* Consumer clicks "By Release Date" and the artist's beats are now ordered by that and grouped by album instead of by playback count
 * Consumer enters a beat name in the search field and immediately the beat list is filtered according to that search
 * Consumer clicks on the "Split" button of a beat in the search results and the split page opens
 * Consumer clicks on the selection preset "Instrumental" and only the instrumental channels remain selected
@@ -47,11 +51,22 @@
 * Consumer doesn't want to log in and clicks "Cancel"
 * Consumer goes back to homepage, clicks split on another trending song
 * Consumer goes back to homepage, clicks split on the initially split song and the channel selection was discarded and is back to default
+* Consumer clicks on "Add to Playlist" on a beat. A popup appears "This feature requires an account .. Login / Sign Up ?"
+* Consumer doesn't want to log in and clicks "Cancel"
 
-# Logged In Consumer Listening to Beats
+# Logged In Consumer -- Adding a beat to a Playlist
 
-* Consumer opens site on their phone
+* Consumer clicks on "Add to Playlist" on a beat. The AddToPlaylist page opens up.
+* Consumer enters new playlist name under the "New Playlist" section and clicks "Add to Playlist" then the playlist opens up
+
+# Logged In Consumer -- Channel Selection Persistence
+
 * Consumer clicks "Split" on a track on the home page trending list
 * Consumer selects some channels
 * Consumer goes back, clicks "Play" on another trending song
 * Consumer clicks "Split" again on the first selected song and the selected channels were saved from the previous time
+
+# Logged In Consumer -- Playing from the Playback History
+
+* Consumer clicks on "Playback History" and a list of previously played beats loads
+* Consumer clicks play on a beat that isn't the newest in the playback history (playing a beat from history doesn't affect history)
