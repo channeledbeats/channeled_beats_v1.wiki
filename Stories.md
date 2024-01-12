@@ -1,8 +1,3 @@
-# Producer Uploading a Beat
-
-* Producer realized the album is wrong and clicks "Edit Beat"
-* Producer selects a different album
-
 # Producer
 
 ## Producer -- Creating an Account
